@@ -1,1 +1,17 @@
-Welcome to the backend19-20 wiki!
+# Week 1 
+
+## Ideeën voor datingsite / datingapp
+* **Dating app op voor de supporters van de 18 Eredivisie clubs in het seizoen 19/20.**
+  * Matches op basis van club voorkeur. 
+* Dating app op basis van filmgenres.
+  * Op basis van de aangegeven filmgenres (max 3) wordt je gematcht. 
+* Dating app op basis van favoriet gerecht wat je kunt koken. 
+  * Match op basis van wat je kunt koken. 
+* Dating app voor mensen die een gezamelijk onderwerp haten.
+  * Op basis van een onderwerp wat je haat wordt je gematcht. 
+* Dating app op basis van karaktereigenschappen.
+  * Matchen gebeurt op karaktereigenschappen die je hebt ingevuld, niemand heeft een foto. 
+
+## Style guide
+
+## Benchmark
