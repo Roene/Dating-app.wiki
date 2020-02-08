@@ -15,6 +15,6 @@
 ## Style guide
 Ik wil de dating app voor supporters van 18 Eredivisie clubs uitwerken. Op basis van dit idee heb ik een kleine style guide ontwikkeld. 
 
-
+![Style guide](https://github.com/Roene/backend19-20/blob/master/projectfiles/style_guide_datingapp.png)
 
 ## Benchmark
