@@ -73,7 +73,7 @@ om gebruik te maken van extra features zoals het lezen en versturen van berichte
 * Koppel zoekt vrouw
 
 ### User actions
-* Registeren
+* Registreren
 * Aanmelden
 * Foto's toevoegen
 * Profiel aanmaken / bewerken
@@ -81,7 +81,7 @@ om gebruik te maken van extra features zoals het lezen en versturen van berichte
 * Chatten
 * Foto's versturen
 * Blokkeren / de-blokkeren
-* Aderventies weghalen
+* Reclame weghalen
 
 ### User interactions
 * Liken
