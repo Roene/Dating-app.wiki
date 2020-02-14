@@ -87,5 +87,3 @@ om gebruik te maken van extra features zoals het lezen en versturen van berichte
 * Liken
 * Porren
 * Knipoog versturen (of iets wat hierop lijkt) 
-
-## Job stories
