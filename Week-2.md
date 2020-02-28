@@ -12,3 +12,4 @@ In deze schetsen is de Homepage te zien, hier komt de gebruiker standaard op. Ve
 Als een account succesvol is kom je op de inlogpagina en krijg je een bevestiging. Als er iets fout is gegaan bij het aanmaken van een account blijf je op de registreren pagina en krijg je een foutmelding als bijvoorbeeld het email adres niet goed is ingevuld. 
 
 ## Sitemap
+![](https://i.imgur.com/XrmzSlF.jpg)
