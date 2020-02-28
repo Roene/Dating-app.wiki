@@ -13,3 +13,4 @@ Als een account succesvol is kom je op de inlogpagina en krijg je een bevestigin
 
 ## Sitemap
 ![](https://i.imgur.com/XrmzSlF.jpg)
+Voor de feature die ik wil gaan uitwerken zijn schermen 1.0, 2.0 & 3.0 van belang. Als ik tijd over heb wil ik door met de rest van deze schermen. 
