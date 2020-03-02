@@ -1,1 +1,3 @@
-Week 3 
+Deze week ben ik nadat ik duidelijk had welke feature ik wilde uitwerken begonnen met het bouwen van deze feature. Eerst ben ik gestart met het maken van EJS pagina's die naar elkaar kunnen linken. Vervolgens heb ik hier content aan toegevoegd en CSS voor de style. Nadat ik dit allemaal werkend had ben ik begonnen met het toevoegen van functionaliteiten zoals het versturen van data uit de applicatie naar de database. 
+
+# POST Request 
