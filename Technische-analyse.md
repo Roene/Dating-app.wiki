@@ -68,8 +68,23 @@ Het makkelijkste is om direct vanuit de master branch een development branch te 
 
 # Databases
 
-## SQL
-
-## NoSQL 
+## SQL vs NoSQL
 
 # NPM
+NPM maakt het leven van de developer een stuk makkelijker. NPM is Node Package Manager waarop developers hun code delen zodat andere developers het niet opnieuw hoeven schrijven maar dit kunnen hergebruiken. 
+
+## Hoe te gebruiken
+NPM packages kun je installeren door naar je terminal te gaan en `npm install --save <packageName>` in te voeren. Vervolgens kun je deze in je server file requiren 
+```js 
+const express = require('express')
+```
+De packages die je gebruikt binnen een project komen in je **package.json** te staan zodat je niet al je gebruikte packages hoeft te uploaden. Het enige wat je moet doen is als je iemands anders project opstart `npm install` te doen en alle gebruikte packeges worden geïnstalleerd voor je. Packages kun je ook global installeren door `npm install <packageName> -g` te doen, dit houd in dat deze package niet alleen voor dit project is maar globaal wordt geïnstalleerd. Als laatste heb je ook nog de **dev packages**, deze zijn voor de development. Een voorbeeld kan zijn **nodemon** die elke keer nadat je een file aanpast de server voor je restart. Een dev packages installeer je door middel van 
+`npm install --save-dev <packageName>`
+
+## Handige packages
+Hieronder een aantal packages die ik gebruik binnen dit project. 
+
+* [bcrypt](https://www.npmjs.com/package/bcrypt) voor het hashen van wachtwoorden in de database.
+* [multer](https://www.npmjs.com/package/multer) voor het uploaden van files.
+* [mongoose](https://www.npmjs.com/package/mongoose) voor het versturen van data naar de database. 
+* [jwt](https://www.npmjs.com/package/jsonwebtoken) voor authenticatie van de gebruikers.
