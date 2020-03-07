@@ -24,6 +24,8 @@ Ik wil de dating app voor supporters van 18 Eredivisie clubs uitwerken. Op basis
 naar mannen of vrouwen. Als iemand anders jou terug liked kun je een gesprek starten, je krijgt hiervan ook een melding op je telefoon. Swipen gaat op basis van een of meerdere foto's
 met een korte omschrijving van die persoon. Tinder heeft ook betaalde features. Als je betaald heb je onbeperkt likes en kun je zien of iemand jou heeft geliked.  
 **Wat opvalt:** De kwaliteit van de matches maakt op Tinder niet veel uit, de app is meer gebasseerd op het aantal matches. Wel is de app toegankelijk om iemands profiel te bekijken. 
+![Tinder](https://i.imgur.com/KB4NyKK.png)
+![Tinder](https://i.imgur.com/DKq3D4j.png)
 
 **Happn**  
 **Website:** https://www.happn.com/  
@@ -40,18 +42,21 @@ of net zoals bij Tinder swipen. Je kan ook badges verdienen als gebruiker zodat 
 krijg je toegang tot functies zoals berichten lezen en versturen, alle foto's van iemand zien en onbeperkt profielen bekijken.  
 **Wat opvalt:** Lexa claimt gratis te zijn, dat is ook zo maar om echt op zoek te gaan naar een relatie moet je betalen. Wat wel opvallend is dat Lexa ook
 offline evenementen organiseert zodat mensen elkaar kunnen leren kennen. 
+![Lexa](https://i.imgur.com/2OJfdbz.png)
 
 **The inner circle**  
 **Website:** https://theinnercircle.co/  
 **Matchings systeem:** Je kunt mensen liken op basis van een foto met een profiel tekst. Wat de the inner circle zo bijzonder maakt is dat mensen alleen toegang kunnen krijgen als ze worden uitgenodigd door 
 iemand die al op de app zit. Als je je dan aanmeld wordt je eerst gescreend voor je toegang krijgt. Zo willen de makers van de app het exlusief houden.  
 **Wat opvalt:** Je kan alleen toegang krijgen als je wordt uitgenodigd door iemand die al op de app zit. Ook kun je er vanaf worden gegooid als je je niet aan de voorwaarde houd. Verder organiseren ze ook verschillende
-evenementen voor gebruikers over de hele wereld. 
+evenementen voor gebruikers over de hele wereld.
+![The Inner Circle](https://i.imgur.com/v7rm9ry.png) 
 
 **Second Love**  
 **Website:** https://www.secondlove.nl/  
 **Matchings systeem:** Second love richt zich op mensen die opzoek zijn naar een affaire of avontuur bij hun in de buurt. Ze claimen dat er op de website alleen serieuze profielen aanwezig zijn.  
 **Wat opvalt:** Het aanmelden is hier ook gratis, maar om bijvoorbeeld te kunnen chatten moet je ook weer een betaald lidmaatschap hebben.
+![Second Love](https://i.imgur.com/itwPsdV.png)
 
 ### Wat algemeen opvalt
 Bij veel datingsites moet je je natuurlijk registreren voor je ziet welke gebruikers er nog meer op zitten. Ook zeggen veel sites dat ze gratis zijn maar als je aangemeld bent blijkt dat je toch moet betalen
