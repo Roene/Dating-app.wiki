@@ -55,6 +55,14 @@ Het is misschien wat meer type werk maar doordat het veel op HTML lijkt vind ik 
 # Editors
 
 # GitHub 
+Binnen dit project gebruik ik GithHub om mijn code te delen. GitHub is een groot platform waarbij developers code online zetten. Op GitHub staat veel opensourcesoftware omdat de broncode door iedereen bekeken kan worden. GitHub ondersteund Git dat gebruikt wordt voor versiebeheer. Je hebt ook nog andere platformen zoals GitLab of Bitbucket waar je code op kan delen. 
+
+## Hoe gebruik ik GitHub
+Aangezien ik nu alleen werk werk ik vanuit de master branch. Ik maak geen gebruik van verschillende branches aangezien niemand anders de code aanpast. Wel probeer ik duidelijke commits te maken bij elke aanpassing die ik heb gedaan. Ook werk ik niet met verschillende branches omdat ik aan dezelfde feature werk. 
+
+## Hoe GitHub te gebruiken in een team project
+Het makkelijkste is om direct vanuit de master branch een development branch te maken. Vervolgens moet elk teamlid deze development branch lokaal hebben staan. Vanaf hier kun je dan per persoon verschillende feature branches gaan maken. Het beste is om de naamgeving hetzelfde te houden bijvoorbeeld `feature/<featurenaam>` maar dit zal je met je teamleden moeten overleggen. Als de feature klaar is kun je een pull request aanmaken zodat je de feature branch kan mergen met de development branch. Zo'n GitHub workflow kan er zo uit komen te zien :
+![GitFlow](https://i.imgur.com/NLLooce.png)
 
 # Linters
 
