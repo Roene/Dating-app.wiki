@@ -1,3 +1,4 @@
+In dit hoofdstuk is al mijn technisch onderzoek / analyse terug te vinden die ik gedaan heb tijdens dit project. 
 
 # Inhoudsopgave
 * [Terminal](https://github.com/Roene/Dating-app/wiki/Technische-analyse#Terminal)
@@ -5,11 +6,51 @@
 * [Editors](https://github.com/Roene/Dating-app/wiki/Technische-analyse#Editors)
 * [GitHub](https://github.com/Roene/Dating-app/wiki/Technische-analyse#GitHub)
 * [Linters](https://github.com/Roene/Dating-app/wiki/Technische-analyse#Linters)
-* [MongoDB](https://github.com/Roene/Dating-app/wiki/Technische-analyse#MonboDB)
+* [Databases](https://github.com/Roene/Dating-app/wiki/Technische-analyse#Databases)
+* [NPM](https://github.com/Roene/Dating-app/wiki/Technische-analyse#NPM)
 
 # Terminal
+Als developer werk je veel met de terminal. Aangezien ik met een Windows OS heb is aangeraden om Bash te gebruiken. Dit is eenvoudig te installeren via deze instructies [bash installatie](https://www.windowscentral.com/install-windows-subsystem-linux-windows-10). 
+
+In de terminal kun zelf wat handige dingen instellen. Zo heb ik onder andere het weerbericht in mijn woonplaats als ik de terminal voor de eerste keer opstart. Dit kun je instellen in de `.bashrc`. Deze regel haalt het weerbericht voor mij op `curl wttr.in/Haarlem`.
+
+Wat ook handig is in de terminal zijn **aliases**, deze kun je gebruiken zodat je niet constant door alle mappen hoeft te gaan maar zodat je met 1 command in de juiste map zit. Hier is een voorbeeld van mijn alias: 
+`alias cdbackend='cd /mnt/d/school/herkansingen/backend'`. Voor Github kun je ook aliases gebruiken ` alias gs='git status'` mijn voorkeur gaat echter uit naar het volledig typen als ik iets met Git doe 👍 .                                                                                                          
 
 # Templating
+Je hebt 3 grote template engines die je zou kunnen gebruiken, dit zijn **pug**, **handlebars** en **ejs**. Om deze te gebruiken heb je sowieso NPM nodig om ze te installeren. In je express server geef je dan aan welke template engine je gebruikt. Dit doe je op de volgende manier 
+```js
+.set('view engine', 'ejs')
+.set('views', 'views')
+```
+## Pug
+Pug vind ik persoonlijk de minst handige om te gebruiken. Een voordeel van pug is wel dat je weinig code hoeft te schrijven. 
+```js
+-
+var list = ["Uno", "Dos", "Tres", "Cuatro", "Cinco", "Seis"]
+each item in list
+  li= item
+```
+De code hierboven maakt een list item aan die in de browser gerenderd wordt.
+
+## Handlebars 
+Handlebars lijkt al iets meer op HTML en werkt op de volgende manier 
+`<p>{{firstname}} {{lastname}}</p>`, dit stukje maakt als firsname en lastname bekend zijn een paragraph item aan die door de browser gerenderd wordt
+
+## EJS 
+EJS lijkt veel op html en de syntax ziet er zo uit 
+```js
+<h1><%=title%></h1>
+<ul>
+   <%for (var i=0;i<supplies.length; i++){%>
+     <li>
+         <a href='supplies/<%= supplies[i] %>'></a>
+         <%=supplies[i]%>
+     </li>
+   <%}%>
+</ul>
+``` 
+Het is misschien wat meer type werk maar doordat het veel op HTML lijkt vind ik het de fijnste template engine om te gebruiken voor dit project. Ook heb ik in eerdere projecten al ervaring op gedaan met EJS waardoor ik er er aan gewend ben geraakt om deze te gebruiken. 
 
 # Editors
 
@@ -17,4 +58,10 @@
 
 # Linters
 
-# MongoDB
+# Databases
+
+## SQL
+
+## NoSQL 
+
+# NPM
