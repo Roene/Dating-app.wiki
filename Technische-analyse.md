@@ -15,7 +15,8 @@ Als developer werk je veel met de terminal. Aangezien ik met een Windows OS heb 
 In de terminal kun zelf wat handige dingen instellen. Zo heb ik onder andere het weerbericht in mijn woonplaats als ik de terminal voor de eerste keer opstart. Dit kun je instellen in de `.bashrc`. Deze regel haalt het weerbericht voor mij op `curl wttr.in/Haarlem`.
 
 Wat ook handig is in de terminal zijn **aliases**, deze kun je gebruiken zodat je niet constant door alle mappen hoeft te gaan maar zodat je met 1 command in de juiste map zit. Hier is een voorbeeld van mijn alias: 
-`alias cdbackend='cd /mnt/d/school/herkansingen/backend'`. Voor Github kun je ook aliases gebruiken ` alias gs='git status'` mijn voorkeur gaat echter uit naar het volledig typen als ik iets met Git doe 👍 .                                                                                                          
+`alias cdbackend='cd /mnt/d/school/herkansingen/backend'`. Voor Github kun je ook aliases gebruiken ` alias gs='git status'` mijn voorkeur gaat echter uit naar het volledig typen als ik iets met Git doe 👍 . 
+![Terminal](https://i.imgur.com/xephP4G.png)                                                                                                         
 
 # Templating
 Je hebt 3 grote template engines die je zou kunnen gebruiken, dit zijn **pug**, **handlebars** en **ejs**. Om deze te gebruiken heb je sowieso NPM nodig om ze te installeren. In je express server geef je dan aan welke template engine je gebruikt. Dit doe je op de volgende manier 
