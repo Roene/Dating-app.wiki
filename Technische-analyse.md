@@ -54,6 +54,52 @@ EJS lijkt veel op html en de syntax ziet er zo uit
 Het is misschien wat meer type werk maar doordat het veel op HTML lijkt vind ik het de fijnste template engine om te gebruiken voor dit project. Ook heb ik in eerdere projecten al ervaring op gedaan met EJS waardoor ik er er aan gewend ben geraakt om deze te gebruiken. 
 
 # Editors
+Als developer ga je veel met text editors werken. Iedereen heeft hierin zijn of haar eigen voorkeur. Toen ik begon met programmeren gebruikte ik **notepad++**, vervolgens ben ik overgestapt op **Sublime text editor 3** en sinds vorig jaar werk ik met **Visual studio code**. Elke text editor heeft zo zijn of haar voordelen. 
+
+### Sublime
+**Voordelen**
+* Available for all Platforms.
+* Outperforms every other editor. Unbelievable speed and performance.
+* Takes only about 10 MB of space on your disk.
+* Reliable.
+
+**Nadelen**
+* Takes some time to configure it, since you have to install a lot of plugins to really get everything out of it.
+* Git integration isn’t the greatest.
+
+### Atom ⚛
+**Voordelen**
+* Available for all platforms, even for Linux.
+* It’s a Freebie!
+* Amazing Git integration. But no wonder, since it comes from GitHub.
+* A whole lot of users and tutorials on Medium.
+* Best file-tree-view across all editors.
+* Easy-to-use package-installer, and lots of packages and plugins available.
+* Can be used as an IDE, not just for web development.
+
+**Nadelen**
+* Takes some time to get the right setup.
+* Project manager possibilities are a bit limited but plugins can fix that
+* It runs on Electron, so it is a bit slow and takes some time to respond, espacially with large repos.
+* Don’t use large files, if you aren’t in love with laggs and bugs.
+
+### Visual studio code 
+**Voordelen**
+* Available for all Platforms.
+* It’s free.
+* It’s fast.
+* Git integration is good.
+* Reliable and stable, doesn’t crash at all.
+
+**Nadelen**
+* No fancy features like a live-preview.
+* I mean, it’s Microsoft …
+
+Bron : [Comparison of the best text editors for web developers](https://medium.com/@m_ko/comparison-of-the-best-text-editors-for-web-developers-8562cc948a85)
+
+## Mijn keuze
+Ik vind visual code persoonlijk het fijnste werken. Je hebt een ingebouwde terminal die je zou kunnen gebruiken, de Git integratie vind ik makkelijk werken en er zijn veel extensies die je kan downloaden. Zo heb ik de extensie live share waarbij je met meerdere mensen tegelijk in hetzelfde bestand kan werken. Ook de optie live server is heel handig hoewel die voor dit project niet nodig is. Op aanraden van Andy een klasgenoot van mij heb ik ook nog een extensie gedownload die de icons van je bestanden duidelijker maakt. 
+![Visual code](https://i.imgur.com/UT5pbRw.png)
 
 # GitHub 
 Binnen dit project gebruik ik GithHub om mijn code te delen. GitHub is een groot platform waarbij developers code online zetten. Op GitHub staat veel opensourcesoftware omdat de broncode door iedereen bekeken kan worden. GitHub ondersteund Git dat gebruikt wordt voor versiebeheer. Je hebt ook nog andere platformen zoals GitLab of Bitbucket waar je code op kan delen. 
