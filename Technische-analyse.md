@@ -137,6 +137,9 @@ Bij NoSQL wordt vaak gepraat over collections in plaats van tabellen zoals bij S
 
 Ik had een lichte voorkeur voor SQL voor dit project maar nu ik bezig ben geweest met NoSQL zie ik daar ook de pluspunten van.
 
+## MongoDB Atlas (DBaaS)
+Tijdens dit project heb ik gekozen om met MongoDB Atlas te werken. Hierin kun je je eigen cluster aanmaken waarin jouw database draait. Dit heeft als voordeel dat je je database niet lokaal hoeft te draaien maar dat de database ergens anders draait. Een nadeel van een database op afstand is wel dat je altijd internet verbinding nodig hebt om deze te kunnen bereiken
+
 # NPM
 NPM maakt het leven van de developer een stuk makkelijker. NPM is Node Package Manager waarop developers hun code delen zodat andere developers het niet opnieuw hoeven schrijven maar dit kunnen hergebruiken. 
 
