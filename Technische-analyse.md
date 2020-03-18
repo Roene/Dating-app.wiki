@@ -120,10 +120,22 @@ Je hebt verschillende database types, SQL en NoSQL. SQL staat voor Structured Qu
 * 1 op meer relatie.
 * meer op 1 relatie.
 * 1 op 1 relatie
-In de SQL database heb je een primary key, deze is altijd uniek en vaak een integer. Een SQL database zou er zo uit kunnen zien. 
+
+In de SQL database heb je een primary key, deze is altijd uniek en vaak een integer. Ook is de SQL taal een aparte taal en kan een query er zo uit zien: 
+```
+connection.query('SELECT * FROM users WHERE username = ?', username, done)
+```
+Een SQL database zou er zo uit kunnen zien. 
 ![SQL database](https://i.stack.imgur.com/XZu6A.png)
 Bron afbeelding : [SQL database afbeelding](https://stackoverflow.com/questions/57089768/sql-attendance-database-design)
 
+NoSQL is een variant waarbij minder snel relaties worden gelegd dan een SQL database. Het voordeel van NoSQL is dat dat het geen eigen taal is. In dit project kan ik gewoon JavaScript gebruiken om data op te halen, dat zou er zo uit kunnen zien: 
+```js 
+const users = await User.find({ _id: {$ne: req.user._id} }).lean(
+```
+Bij NoSQL wordt vaak gepraat over collections in plaats van tabellen zoals bij SQL. Wat ook een voordeel is bij NoSQL is dat je verschillende documenten (data) naar de database kan sturen. Bij SQL zit je vast aan de structuur van je database. 
+
+Ik had een lichte voorkeur voor SQL voor dit project maar nu ik bezig ben geweest met NoSQL zie ik daar ook de pluspunten van.
 
 # NPM
 NPM maakt het leven van de developer een stuk makkelijker. NPM is Node Package Manager waarop developers hun code delen zodat andere developers het niet opnieuw hoeven schrijven maar dit kunnen hergebruiken. 
