@@ -8,6 +8,7 @@ In dit hoofdstuk is al mijn technisch onderzoek / analyse terug te vinden die ik
 * [Linters](https://github.com/Roene/Dating-app/wiki/Technische-analyse#Linters)
 * [Databases](https://github.com/Roene/Dating-app/wiki/Technische-analyse#Databases)
 * [NPM](https://github.com/Roene/Dating-app/wiki/Technische-analyse#NPM)
+* [Deployment](https://github.com/Roene/Dating-app/wiki/Technische-analyse#deployment)
 
 # Terminal
 Als developer werk je veel met de terminal. Aangezien ik met een Windows OS heb is aangeraden om Bash te gebruiken. Dit is eenvoudig te installeren via deze instructies [bash installatie](https://www.windowscentral.com/install-windows-subsystem-linux-windows-10). 
@@ -160,7 +161,10 @@ Hieronder een aantal packages die ik gebruik binnen dit project.
 * [jwt](https://www.npmjs.com/package/jsonwebtoken) voor authenticatie van de gebruikers.
 
 # Deployment
+Als je applicatie klaar is voor gebruik kun je er voor kiezen om deze te deployen en om deze live te zetten voor andere mensen. Wel moet je opletten of je een static of dynamic website hebt om te hosten. 
 
 ## Static
+Een static website / app hosten kun je doen bij GitHub. Dit is een voorbeeld van een static website die gehost wordt op GitHub pages. [Static-website](https://roene.github.io/frontend-data/datavis/)
 
 ## Dynamic
+Om een dynamic website te hosten zijn er verschillende services. Een van de bekendere is [Heroku](https://dashboard.heroku.com/). Hier kun je een dynamic website hosten en bijvoorbeeld je GitHub koppelen zodat als je een commit maakt deze meteen op de live versie komt te staan. 
