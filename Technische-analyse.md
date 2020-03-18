@@ -116,6 +116,14 @@ Het makkelijkste is om direct vanuit de master branch een development branch te 
 # Databases
 
 ## SQL vs NoSQL
+Je hebt verschillende database types, SQL en NoSQL. SQL staat voor Structured Query Language. SQL wordt voornamelijk gebruikt voor het leggen van relaties binnen de database. In SQL wordt voornamelijk gepraat over tabellen. In deze tabellen kun je relaties leggen: 
+* 1 op meer relatie.
+* meer op 1 relatie.
+* 1 op 1 relatie
+In de SQL database heb je een primary key, deze is altijd uniek en vaak een integer. Een SQL database zou er zo uit kunnen zien. 
+![SQL database](https://i.stack.imgur.com/XZu6A.png)
+Bron afbeelding : [SQL database afbeelding](https://stackoverflow.com/questions/57089768/sql-attendance-database-design)
+
 
 # NPM
 NPM maakt het leven van de developer een stuk makkelijker. NPM is Node Package Manager waarop developers hun code delen zodat andere developers het niet opnieuw hoeven schrijven maar dit kunnen hergebruiken. 
