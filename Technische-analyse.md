@@ -158,3 +158,9 @@ Hieronder een aantal packages die ik gebruik binnen dit project.
 * [multer](https://www.npmjs.com/package/multer) voor het uploaden van files.
 * [mongoose](https://www.npmjs.com/package/mongoose) voor het versturen van data naar de database. 
 * [jwt](https://www.npmjs.com/package/jsonwebtoken) voor authenticatie van de gebruikers.
+
+# Deployment
+
+## Static
+
+## Dynamic
