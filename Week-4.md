@@ -114,7 +114,9 @@ Ook word hier het hashen van wachtwoorden geregeld. In de _user.js in de map rou
         }
     })
 ```
+Zo ziet mijn database eruit nu : 
 
+![Database](https://i.imgur.com/ZM7PV2j.png)
 
 ## Inloggen
 Voor het inloggen moeten de ingevoerde email en wachtwoord een juiste combinatie zijn van wat in de database staat. 
