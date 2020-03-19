@@ -113,9 +113,53 @@ Het makkelijkste is om direct vanuit de master branch een development branch te 
 ![GitFlow](https://i.imgur.com/NLLooce.png)
 
 # Linters
+Code linters kun je gebruiken om je code aan standaard kwaliteitseisen te laten voldoen. Er zijn verschillende linters die voor verschillende talen werken. 
+
+## JS Lint
+**Pros**
+* It comes pre-configured and is ready to go
+
+**Cons**
+* It is not user configurable
+* It is not extensible — we cannot add custom rules
+* It does not very good documentation
+* Difficult to identify the rule which is failing
+* No support for ES6 or React
+
+## JS Hint
+**Pros**
+* It has very good community support
+* Configurable — we can easily configure, enable/disable rules
+* Has support for many libraries out of the box, like jQuery, QUnit, NodeJS, Mocha
+* Supports basic ES6
+
+**Cons**
+* Difficult to know which rule is failing
+* Not extensible — we cannot create custom rules
+* Does not support React
+
+**ES Lint**
+**Pros**
+* Completely configurable — we can configure/enable/disable any rule
+* Extensible — We can create our own rules
+* Has a rich set of existing rules as per best practices
+* Completely supports ES6 and React
+* Easy to understand output with rule names
+* Rules are very well documented with examples
+* Configured through a configuration file (json/yaml/js) — Easy to share configuration across team members
+* Easy integration with IDE
+
+**Cons**
+* Needs initial configuration to get started
+* A bit slow
+
+Bron : [JavaScript Linting Tools Comparison](https://codeburst.io/javascript-linting-tools-comparison-ebcb4aa23c49)
+
+## Mijn keuze
+Ik heb gekozen voor ES Lint omdat dit de meest gangbare linter is. Ook heeft het support voor ES6 waarmee ik onder andere mee werk tijdens dit project. Ik heb ES Lint niet in mijn terminal geconfigureerd maar in mij editor. 
+![ES Lint](https://i.imgur.com/RYbZgZM.png)
 
 # Databases
-
 ## SQL vs NoSQL
 Je hebt verschillende database types, SQL en NoSQL. SQL staat voor Structured Query Language. SQL wordt voornamelijk gebruikt voor het leggen van relaties binnen de database. In SQL wordt voornamelijk gepraat over tabellen. In deze tabellen kun je relaties leggen: 
 * 1 op meer relatie.
@@ -132,7 +176,7 @@ Bron afbeelding : [SQL database afbeelding](https://stackoverflow.com/questions/
 
 NoSQL is een variant waarbij minder snel relaties worden gelegd dan een SQL database. Het voordeel van NoSQL is dat dat het geen eigen taal is. In dit project kan ik gewoon JavaScript gebruiken om data op te halen, dat zou er zo uit kunnen zien: 
 ```js 
-const users = await User.find({ _id: {$ne: req.user._id} }).lean(
+const users = await User.find({ _id: {$ne: req.user._id} }).lean()
 ```
 Bij NoSQL wordt vaak gepraat over collections in plaats van tabellen zoals bij SQL. Wat ook een voordeel is bij NoSQL is dat je verschillende documenten (data) naar de database kan sturen. Bij SQL zit je vast aan de structuur van je database. 
 
