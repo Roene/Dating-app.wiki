@@ -212,3 +212,11 @@ Een static website / app hosten kun je doen bij GitHub. Dit is een voorbeeld van
 
 ## Dynamic
 Om een dynamic website te hosten zijn er verschillende services. Een van de bekendere is [Heroku](https://dashboard.heroku.com/). Hier kun je een dynamic website hosten en bijvoorbeeld je GitHub koppelen zodat als je een commit maakt deze meteen op de live versie komt te staan. 
+
+Hoe je precies moest deployen koste even wat tijd om uit te zoeken maar is uiteindelijk gelukt. Als eerste moet je een account aanmaken bij Heroku. Vervolgens moet je app aanmaken in Heroku, dat wijst zich stap voor stap. Daarna moet je de vertellen hoe je wilt deployen, het makkelijkste is om je GitHub repo te koppelen. Nu moet je nog **config vars** in gaan stellen bij het kopje *settings*. De config vars zijn hetzelfde als wat in je .env staan. De .env kan Heroku namelijk niet uitlezen en dan krijg je een error zoals deze. 
+```
+the `uri` parameter to `openUri()` must be a string, got "undefined". Make sure the first parameter to `mongoose.connect()` or `mongoose.createConnection()` is a string.',
+``` 
+Als je dit heb ingesteld moet je je server file nog aanpassen voor de port. Heroku voegt namelijk automatisch een port toe, zie [stackoverflow](https://stackoverflow.com/questions/15693192/heroku-node-js-error-web-process-failed-to-bind-to-port-within-60-seconds-of). Als alles gelukt is kun je deployen. 
+
+Mijn live versie staat hier : [EreDate](https://eredate.herokuapp.com/). Let op mobile only 📱📱📱
