@@ -138,7 +138,7 @@ Code linters kun je gebruiken om je code aan standaard kwaliteitseisen te laten 
 * Not extensible — we cannot create custom rules
 * Does not support React
 
-**ES Lint**
+## ES Lint
 **Pros**
 * Completely configurable — we can configure/enable/disable any rule
 * Extensible — We can create our own rules
